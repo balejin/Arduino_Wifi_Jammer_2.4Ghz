@@ -6,9 +6,11 @@
 
 #define BT1 2
 #define BT2 3
+#define CE 8
+#define CNS 9
 
 U8G2_SSD1305_128X64_ADAFRUIT_1_4W_HW_SPI u8g2(U8G2_R0, 7, 5, 6); //dc 5 res 6 cs 7
-RF24 radio(8, 9); // CE, CSN
+RF24 radio(CE, CNS); // CE, CSN
 
 bool jamming = false;
 int channels = 0;
