@@ -15,10 +15,10 @@ The development of the jammer is for educational purposes only and will not be h
 # Schematic
 | Arduino Pin | nRF24 |
 |-------------|-------|
-| 9           | CE    |
+| 8           | CE    |
 | 13          | SCK   |
 | 12          | MISO  |
-| 10          | CNS   |
+| 9           | CNS   |
 | 11          | MOSI  |
 | 3V3         | VCC   |
 | GND         | GND   |
